@@ -87,6 +87,7 @@ For more information about the maintainer role, see the [community repository](h
 - [Curtis Robert](https://github.com/crobert-1), Splunk
 - [David Ashpole](https://github.com/dashpole), Google
 - [Israel Blancas](https://github.com/iblancasa), Coralogix
+- [Jared Tan](https://github.com/JaredTan95), DaoCloud
 - [Joshua MacDonald](https://github.com/jmacd), Microsoft
 - [Paulo Dias](https://github.com/paulojmdias), Five9
 - [Paulo Janotti](https://github.com/pjanotti), Splunk
@@ -105,7 +106,6 @@ For more information about the approver role, see the [community repository](htt
 - [Dylan Strohschein](https://github.com/dyl10s), Dynatrace
 - [George Krajcsovits](https://github.com/krajorama), Grafana Labs
 - [James Moessis](https://github.com/jamesmoessis), Atlassian
-- [Jared Tan](https://github.com/JaredTan95), DaoCloud
 - [Khushi Jain](https://github.com/khushijain21), Elastic
 - [Mike Goldsmith](https://github.com/MikeGoldsmith), Honeycomb
 - [Murphy Chen](https://github.com/Frapschen), DaoCloud
